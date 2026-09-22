@@ -3,12 +3,12 @@
 
 void Contact::setFirstName(std:: string name)
 {
-    _nickname = name;
+    _firstname = name;
 }
 
 std::string Contact::getFirstName()
 {
-    return _nickname;
+    return _firstname;
 }
 
 void Contact::setLastName(std:: string name)
