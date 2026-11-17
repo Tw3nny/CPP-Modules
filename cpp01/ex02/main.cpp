@@ -8,9 +8,9 @@ int main()
     std::string& stringREF = clown;
     // stringREF = "PepeClown";
 
+    std::cout << &clown << std::endl;
     std::cout << stringPTR << std::endl;
     std::cout << &stringREF << std::endl;
-    std::cout << &stringPTR << std::endl;
 
     std::cout << clown << std::endl;
     std::cout << *stringPTR << std::endl;

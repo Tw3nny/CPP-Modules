@@ -44,6 +44,16 @@ int main(int ac, char **av)
         return 1;
     }
 
+    infile.peek();
+    if (infile.bad())
+    {
+        std::cerr << "Error: cannot read " << filename << std::endl;
+        return 1;
+    }
+    std::stringstream buffer;
+    buffer << infile.rdbuf();
+    std::string content = buffer.str();
+
     std::string outname = filename + ".replace";
     std::ofstream outfile(outname.c_str());
     if (!outfile.is_open())
@@ -52,9 +62,6 @@ int main(int ac, char **av)
         return 1;
     }
 
-    std::stringstream buffer;
-    buffer << infile.rdbuf();
-    std::string content = buffer.str();
     outfile << ReplaceAll(content, s1, s2);
     return 0;
 }

@@ -4,7 +4,7 @@ int main()
 {
     randomChump("Alex");
     Zombie* z = newZombie("Bob");
-    z->annonce();
+    z->announce();
     delete z;
     return 0;
 }

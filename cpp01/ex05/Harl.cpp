@@ -46,7 +46,7 @@ void    Harl::complain(std::string level)
     {
         if (levels[i] == level)
         {
-            (this->*funcs[i])();;
+            (this->*funcs[i])();
             return ;
         }
     }
