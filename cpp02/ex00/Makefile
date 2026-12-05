@@ -5,7 +5,7 @@ CPP = c++
 FLAGS = -Wall -Wextra -Werror -std=c++98
 
 #SRCS
-SRCS = main.cpp
+SRCS = main.cpp Fixed.cpp
 
 #OBJS
 OBJ = $(SRCS:.cpp=.o)
